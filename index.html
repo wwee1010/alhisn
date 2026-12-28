@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الحصن لقفل المجلدات</title>
+<meta name="description" content="برنامج صغير لويندوز يقفل أي مجلد بكلمة مرور، دون تثبيت. من شبكة الفجر لتقنية المعلومات.">
+<meta name="theme-color" content="#021716">
+<meta property="og:title" content="الحصن لقفل المجلدات">
+<meta property="og:description" content="برنامج صغير لويندوز يقفل أي مجلد بكلمة مرور، دون تثبيت.">
+<link rel="icon" href="favicon.ico">
+<link rel="preload" href="fonts/Alexandria.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<section class="sky" id="top">
+  <svg class="stars" aria-hidden="true"></svg><div class="moon" aria-hidden="true"></div>
+  <svg class="fort lit" viewBox="0 0 1600 800" aria-hidden="true">
+<defs>
+<linearGradient id="fl"><stop stop-color="#2f8d84"/><stop offset=".3" stop-color="#125e5a"/><stop offset="1" stop-color="#052b2a"/></linearGradient>
+<linearGradient id="fw" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#16706a"/><stop offset="1" stop-color="#07403e"/></linearGradient>
+<linearGradient id="far" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1d7a72"/><stop offset="1" stop-color="#14625d"/></linearGradient>
+</defs>
+<path fill="url(#far)" d="M0 500 150 420l90 50 130-110 150 130 120-60 140 90 170-120 130 90 110-50 150 110 110-70 150 80v240H0z"/>
+<path fill="url(#fw)" d="M0 760V520L5 520V507H10V497H14V488H20V497H24V507H29V520L39 520V507H44V497H48V488H54V497H58V507H63V520L73 520V507H78V497H82V488H88V497H92V507H97V520L107 520V507H112V497H116V488H122V497H126V507H131V520L141 520V507H146V497H150V488H156V497H160V507H165V520L175 520V507H180V497H185V488H190V497H194V507H199V520L209 520V507H214V497H219V488H224V497H228V507H234V520L243 520V507H249V497H253V488H258V497H262V507H268V520L277 520V507H283V497H287V488H292V497H296V507H302V520L311 520V507H317V497H321V488H326V497H330V507H336V520L345 520V507H351V497H355V488H360V497H364V507H370V520L379 520V507H385V497H389V488H394V497H398V507H404V520L413 520V507H419V497H423V488H428V497H432V507H438V520L447 520V507H453V497H457V488H462V497H466V507H472V520L481 520V507H487V497H491V488H496V497H500V507H506V520L515 520V507H521V497H525V488H530V497H534V507H540V520L549 520V507H555V497H559V488H564V497H569V507H574V520L583 520V507H589V497H593V488H598V497H603V507H608V520L618 520V507H623V497H627V488H633V497H637V507H642V520L652 520V507H657V497H661V488H667V497H671V507H676V520L686 520V507H691V497H695V488H701V497H705V507H710V520L720 520V507H725V497H729V488H735V497H739V507H744V520L754 520V507H759V497H763V488H769V497H773V507H778V520L788 520V507H793V497H797V488H803V497H807V507H812V520L822 520V507H827V497H831V488H837V497H841V507H846V520L856 520V507H861V497H865V488H871V497H875V507H880V520L890 520V507H895V497H899V488H905V497H909V507H914V520L924 520V507H929V497H933V488H939V497H943V507H948V520L958 520V507H963V497H967V488H973V497H977V507H982V520L992 520V507H997V497H1002V488H1007V497H1011V507H1017V520L1026 520V507H1031V497H1036V488H1041V497H1045V507H1051V520L1060 520V507H1066V497H1070V488H1075V497H1079V507H1085V520L1094 520V507H1100V497H1104V488H1109V497H1113V507H1119V520L1128 520V507H1134V497H1138V488H1143V497H1147V507H1153V520L1162 520V507H1168V497H1172V488H1177V497H1181V507H1187V520L1196 520V507H1202V497H1206V488H1211V497H1215V507H1221V520L1230 520V507H1236V497H1240V488H1245V497H1249V507H1255V520L1264 520V507H1270V497H1274V488H1279V497H1283V507H1289V520L1298 520V507H1304V497H1308V488H1313V497H1317V507H1323V520L1332 520V507H1338V497H1342V488H1347V497H1351V507H1357V520L1366 520V507H1372V497H1376V488H1381V497H1386V507H1391V520L1401 520V507H1406V497H1410V488H1415V497H1420V507H1425V520L1435 520V507H1440V497H1444V488H1450V497H1454V507H1459V520L1469 520V507H1474V497H1478V488H1484V497H1488V507H1493V520L1503 520V507H1508V497H1512V488H1518V497H1522V507H1527V520L1537 520V507H1542V497H1546V488H1552V497H1556V507H1561V520L1571 520V507H1576V497H1580V488H1586V497H1590V507H1595V520L1600 760z"/>
+<path d="M0 552H1600v9H0z" fill="#021a19" opacity=".45"/>
+<path class="lamp" d="M60 591l8 15h-16z"/><path class="lamp" d="M134 591l8 15h-16z"/><path class="lamp" d="M208 591l8 15h-16z"/><path class="lamp" d="M282 591l8 15h-16z"/><path class="lamp" d="M356 591l8 15h-16z"/><path class="lamp" d="M430 591l8 15h-16z"/><path class="lamp" d="M504 591l8 15h-16z"/><path class="lamp" d="M578 591l8 15h-16z"/><path class="lamp" d="M652 591l8 15h-16z"/><path class="lamp" d="M726 591l8 15h-16z"/><path class="lamp" d="M800 591l8 15h-16z"/><path class="lamp" d="M874 591l8 15h-16z"/><path class="lamp" d="M948 591l8 15h-16z"/><path class="lamp" d="M1022 591l8 15h-16z"/><path class="lamp" d="M1096 591l8 15h-16z"/><path class="lamp" d="M1170 591l8 15h-16z"/><path class="lamp" d="M1244 591l8 15h-16z"/><path class="lamp" d="M1318 591l8 15h-16z"/><path class="lamp" d="M1392 591l8 15h-16z"/><path class="lamp" d="M1466 591l8 15h-16z"/><path class="lamp" d="M1540 591l8 15h-16z"/>
+<path fill="url(#fl)" d="M120.0 760L150.0 250L154 250V238H159V228H163V220H167V228H171V238H176V250L184 250V238H189V228H193V220H197V228H201V238H206V250L214 250V238H219V228H223V220H227V228H231V238H236V250L244 250V238H249V228H253V220H257V228H261V238H266V250L274 250V238H279V228H283V220H287V228H291V238H296V250L304 250V238H309V228H313V220H317V228H321V238H326V250L334 250V238H339V228H343V220H347V228H351V238H356V250L360.0 250L390.0 760z"/><path d="M146.0 284H364.0v9H146.0z" fill="#021a19" opacity=".55"/><path d="M150.0 250L120.0 760" stroke="#c9f5ea" stroke-width="3" opacity=".8"/><path class="lamp" d="M183.6 311l8 15h-16z"/><path class="lamp" d="M219.3 311l8 15h-16z"/><path class="lamp" d="M255.0 311l8 15h-16z"/><path class="lamp" d="M290.7 311l8 15h-16z"/><path class="lamp" d="M326.4 311l8 15h-16z"/><path class="lamp" d="M208.8 393l10 19h-20z"/><path class="lamp" d="M255.0 393l10 19h-20z"/><path class="lamp" d="M301.2 393l10 19h-20z"/><rect class="lamp" x="246" y="474" width="18" height="42" rx="9"/><path fill="url(#fl)" d="M1210.0 760L1240.0 250L1244 250V238H1249V228H1253V220H1257V228H1261V238H1266V250L1274 250V238H1279V228H1283V220H1287V228H1291V238H1296V250L1304 250V238H1309V228H1313V220H1317V228H1321V238H1326V250L1334 250V238H1339V228H1343V220H1347V228H1351V238H1356V250L1364 250V238H1369V228H1373V220H1377V228H1381V238H1386V250L1394 250V238H1399V228H1403V220H1407V228H1411V238H1416V250L1424 250V238H1429V228H1433V220H1437V228H1441V238H1446V250L1450.0 250L1480.0 760z"/><path d="M1236.0 284H1454.0v9H1236.0z" fill="#021a19" opacity=".55"/><path d="M1240.0 250L1210.0 760" stroke="#c9f5ea" stroke-width="3" opacity=".8"/><path class="lamp" d="M1273.6 311l8 15h-16z"/><path class="lamp" d="M1309.3 311l8 15h-16z"/><path class="lamp" d="M1345.0 311l8 15h-16z"/><path class="lamp" d="M1380.7 311l8 15h-16z"/><path class="lamp" d="M1416.4 311l8 15h-16z"/><path class="lamp" d="M1298.8 393l10 19h-20z"/><path class="lamp" d="M1345.0 393l10 19h-20z"/><path class="lamp" d="M1391.2 393l10 19h-20z"/><rect class="lamp" x="1336" y="474" width="18" height="42" rx="9"/>
+<path d="M60 770q10 -125 4 -250" stroke="#021918" stroke-width="9" fill="none"/><path d="M64 520Q24 498 -9 538Q24 511 64 520" fill="#021918"/><path d="M64 520Q33 472 7 517Q33 485 64 520" fill="#021918"/><path d="M64 520Q51 455 41 502Q51 468 64 520" fill="#021918"/><path d="M64 520Q77 455 87 502Q77 468 64 520" fill="#021918"/><path d="M64 520Q95 472 121 517Q95 485 64 520" fill="#021918"/><path d="M64 520Q104 498 137 538Q104 511 64 520" fill="#021918"/><path d="M64 520Q102 527 134 562Q102 540 64 520" fill="#021918"/><path d="M64 520Q26 489 -6 530Q26 502 64 520" fill="#021918"/><path d="M118 775q-10 -90 -4 -180" stroke="#021918" stroke-width="9" fill="none"/><path d="M114 595Q74 573 41 613Q74 586 114 595" fill="#021918"/><path d="M114 595Q83 547 57 592Q83 560 114 595" fill="#021918"/><path d="M114 595Q101 530 91 577Q101 543 114 595" fill="#021918"/><path d="M114 595Q127 530 137 577Q127 543 114 595" fill="#021918"/><path d="M114 595Q145 547 171 592Q145 560 114 595" fill="#021918"/><path d="M114 595Q154 573 187 613Q154 586 114 595" fill="#021918"/><path d="M114 595Q152 602 184 637Q152 615 114 595" fill="#021918"/><path d="M114 595Q76 564 44 605Q76 577 114 595" fill="#021918"/><path d="M1540 770q-10 -130 -4 -260" stroke="#021918" stroke-width="9" fill="none"/><path d="M1536 510Q1496 488 1463 528Q1496 501 1536 510" fill="#021918"/><path d="M1536 510Q1505 462 1479 507Q1505 475 1536 510" fill="#021918"/><path d="M1536 510Q1523 445 1513 492Q1523 458 1536 510" fill="#021918"/><path d="M1536 510Q1549 445 1559 492Q1549 458 1536 510" fill="#021918"/><path d="M1536 510Q1567 462 1593 507Q1567 475 1536 510" fill="#021918"/><path d="M1536 510Q1576 488 1609 528Q1576 501 1536 510" fill="#021918"/><path d="M1536 510Q1574 517 1606 552Q1574 530 1536 510" fill="#021918"/><path d="M1536 510Q1498 479 1466 520Q1498 492 1536 510" fill="#021918"/><path d="M1482 776q10 -85 4 -170" stroke="#021918" stroke-width="9" fill="none"/><path d="M1486 606Q1446 584 1413 624Q1446 597 1486 606" fill="#021918"/><path d="M1486 606Q1455 558 1429 603Q1455 571 1486 606" fill="#021918"/><path d="M1486 606Q1473 541 1463 588Q1473 554 1486 606" fill="#021918"/><path d="M1486 606Q1499 541 1509 588Q1499 554 1486 606" fill="#021918"/><path d="M1486 606Q1517 558 1543 603Q1517 571 1486 606" fill="#021918"/><path d="M1486 606Q1526 584 1559 624Q1526 597 1486 606" fill="#021918"/><path d="M1486 606Q1524 613 1556 648Q1524 626 1486 606" fill="#021918"/><path d="M1486 606Q1448 575 1416 616Q1448 588 1486 606" fill="#021918"/>
+<path fill="#032423" d="M0 744l210-8 260 10 330-12 300 12 290-10 210 8v56H0z"/>
+</svg>
+  <nav class="top" aria-label="أقسام الصفحة">
+    <a class="brand" href="#top"><img src="img/icon.png" alt="" width="38" height="38">الحصن</a>
+    <a href="#how">طريقة الاستخدام</a><a href="#modes">طرق القفل</a><a href="#care">قبل أن تقفل</a><a class="keep" href="#get">التحميل</a>
+  </nav>
+  <h1>اقفل أي مجلد بكلمة مرور</h1>
+  <p class="say">ضع «الحصن» في المجلد واكتب كلمة المرور، فتختفي ملفاتك ولا يبقى ظاهرًا إلا البرنامج.</p>
+  <div class="cta"><a class="btn sun" href="download/AlHisn-1.3.exe" download="الحصن.exe">حمّله لويندوز</a><a class="btn glass" href="#how">كيف أستخدمه؟</a></div>
+  <p class="need">ويندوز 10 و11، ملف واحد دون تثبيت، بحجم 226 كيلوبايت</p>
+  <div class="stage" id="try">
+    <div class="win exp" role="group" aria-label="نموذج المجلد">
+      <header><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#e0a33c" d="M4 12a4 4 0 0 1 4-4h11l5 5h16a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path fill="#ffd27a" d="M4 19h40v18a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/></svg>ملفاتي الخاصة</header>
+      <ul class="files" id="files"></ul>
+      <footer id="count" aria-live="polite"></footer>
+    </div>
+    <div class="win app" id="app" role="group" aria-label="نموذج برنامج الحصن">
+      <div class="bar"><svg viewBox="0 0 30 36" aria-hidden="true"><path fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" d="M7.5 17v-6.500a7.500 7.500 0 0 1 15 0V17"/><rect x="2" y="16" width="26" height="19" rx="4" fill="#fff"/><circle cx="15" cy="24" r="2.800" fill="#2b426e"/><path stroke="#2b426e" stroke-width="2.600" stroke-linecap="round" d="M15 25v4"/></svg><div><b id="t"></b><span id="s"></span></div></div>
+      <form id="form"></form>
+    </div>
+    <p class="fake">نموذج للتجربة: اضغط «اقفل المجلد». لا يقفل شيئًا في جهازك ولا يحفظ ما تكتبه.</p>
+  </div>
+</section>
+
+<section class="band" id="how">
+  <div class="in">
+    <h2>تقفله وتفتحه من المجلد نفسه</h2>
+    <ol class="steps">
+      <li><h3>ضعه في المجلد واقفله</h3><p>انقل البرنامج إلى داخل المجلد وشغّله. اكتب كلمة المرور مرتين، ثم اضغط «اقفل المجلد».</p><img src="img/step1.webp" width="407" height="682" loading="lazy" alt="نافذة الحصن: كلمة المرور وتأكيدها وطرق القفل الثلاث وزر اقفل المجلد"></li>
+      <li><div><h3>شغّله لتفتح المجلد</h3><p>بعد القفل يحمل البرنامج اسم مجلدك. شغّله، ولن يطلب منك إلا كلمة المرور.</p></div><img src="img/step3.webp" width="407" height="348" loading="lazy" alt="نافذة الحصن تطلب كلمة المرور لفتح المجلد"></li>
+      <li><div><h3>اختر ما تريد بعد الفتح</h3><dl><dt>تصغير لشريط المهام</dt><dd>يبقى المجلد مفتوحًا، والبرنامج جاهز بجوار الساعة.</dd><dt>استعادة الحماية</dt><dd>يقفل المجلد من جديد بكلمة المرور نفسها.</dd><dt>إلغاء الحماية</dt><dd>يزيل القفل، وتبقى ملفاتك كما كانت.</dd></dl></div><img src="img/step4.webp" width="407" height="369" loading="lazy" alt="نافذة الحصن والمجلد مفتوح، وفيها الخيارات الثلاثة"></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band modes" id="modes">
+  <div class="in">
+    <h2>ثلاث طرق للقفل، اختر بحسب ملفاتك</h2>
+    <p class="lead">كل شريط هنا ملف كبير واحد، والجزء الفاتح هو ما يُشفَّر منه.</p>
+    <div class="trio">
+      <article><div class="strip" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><h3>فوري</h3><p class="for">لإبعاد ملفاتك عمّن يستخدم جهازك</p><p>تُنقل الملفات إلى مكان مخفي لا يفتحه مستكشف ويندوز ولا البرامج العادية. لا تُشفَّر، لذلك قد يصل إليها خبير.</p></article>
+      <article><div class="strip" aria-hidden="true"><i class="x"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="x"></i></div><h3>تشفير سريع</h3><p class="for">لتشفير ملفات كبيرة دون انتظار طويل</p><p>تُشفَّر الملفات الصغيرة كاملة، ومن الكبيرة أولها وآخرها. قد يستخرج خبير أجزاء من وسطها.</p></article>
+      <article><div class="strip" aria-hidden="true"><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i></div><h3>تشفير كامل</h3><p class="for">للملفات الحساسة</p><p>يُشفَّر المحتوى كله بمعيار <bdi>AES-256</bdi>. هو الأقوى والأبطأ، ويزيد وقته مع حجم الملفات.</p></article>
+    </div>
+    <div class="key"><span class="x">مشفّر</span><span>غير مشفّر</span></div>
+    <div class="fast"><b><bdi>1.3</bdi><small>ثانية</small></b><p><strong>لقفل 20 ألف ملف بالطريقة الفورية</strong>قسناها على جهازنا، ومعظم الملفات داخل مجلدات فرعية. تختلف السرعة من جهاز إلى آخر، وتزيد المدة إذا كانت آلاف الملفات خارج المجلدات الفرعية.</p></div>
+  </div>
+</section>
+
+<section class="band care" id="care">
+  <div class="in">
+    <h2>اقرأ هذا قبل أن تقفل</h2>
+    <div>
+      <div class="must"><h3>لا تنسخ المجلد وهو مقفل بالطريقة الفورية</h3><p>إذا نسخته أو نقلته إلى قرص آخر فلن تنتقل ملفاتك، وقد لا يظهر لك أي خطأ. افتحه أولًا ثم انسخه.</p></div>
+      <dl>
+        <div><dt>احفظ كلمة المرور</dt><dd>لا توجد كلمة مرور بديلة، ولا نستطيع استعادتها لك. ومع التشفير يعني نسيانها ضياع الملفات.</dd></div>
+        <div><dt>احتفظ بنسخة احتياطية</dt><dd>القفل لا يمنع الحذف، ومن يحذف المجلد يحذف ما فيه.</dd></div>
+        <div><dt>ابدأ بمجلد تجريبي</dt><dd>جرّبه أولًا على نسخ من ملفاتك، خصوصًا على الفلاش والأقراص الخارجية.</dd></div>
+        <div><dt>أغلق الملفات المفتوحة</dt><dd>الملف المفتوح في برنامج آخر يبقى ظاهرًا، ويخبرك «الحصن» باسمه.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="band get" id="get">
+  <div class="in">
+    <div>
+      <img src="img/icon.png" alt="" width="104" height="104" loading="lazy">
+      <h2>حمّل «الحصن»</h2>
+      <p class="lead">الإصدار <bdi>1.3</bdi> لويندوز 10 و11</p>
+      <a class="btn" href="download/AlHisn-1.3.exe" download="الحصن.exe">تحميل البرنامج</a>
+      <small>ملف exe واحد، بحجم 226 كيلوبايت</small>
+    </div>
+    <div>
+      <details><summary>ظهر لك تنبيه «ناشر غير معروف»؟</summary><p>البرنامج غير موقّع رقميًا، لذلك قد يعرض ويندوز هذا التنبيه. إن حمّلته من هذه الصفحة وطابقت بصمته، فاختر «مزيد من المعلومات» ثم «تشغيل على أي حال». أما إذا قال برنامج الحماية إن الملف ضار فلا تشغّله، وأخبر من أرسله إليك.</p></details>
+      <details><summary>كيف أتأكد أن الملف أصلي؟</summary><p>افتح PowerShell واكتب <bdi>Get-FileHash</bdi> ثم مسافة، واسحب الملف إلى النافذة واضغط Enter. يجب أن تطابق البصمة هذه، ولا يهم اختلاف الحروف الكبيرة والصغيرة:</p><code>35fa614bec53f0f5a3f099c74b827929cfa6354d221dfd5b6b22b09f4e655dee</code></details>
+      <details><summary>هل يحتاج إلى إنترنت؟</summary><p>لا. يعمل كله على جهازك، ولا يرسل ملفاتك ولا كلمة مرورك إلى أي مكان.</p></details>
+      <details><summary>ماذا لو انطفأ الجهاز أثناء القفل؟</summary><p>شغّل البرنامج من المجلد نفسه بعد عودة الجهاز، واكتب كلمة المرور نفسها، فتعود ملفاتك. اختبرنا الانقطاع بالمحاكاة وعادت الملفات سليمة، لكن النسخة الاحتياطية تبقى أضمن.</p></details>
+      <details><summary>كيف أغيّر كلمة المرور أو طريقة القفل؟</summary><p>افتح المجلد واختر «إلغاء الحماية»، ثم اقفله من جديد بما تريد.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="in"><img src="img/logo.png" alt="شعار شبكة الفجر لتقنية المعلومات" width="521" height="481" loading="lazy"><div><p>تصميم وبرمجة: شبكة الفجر لتقنية المعلومات</p><p>جميع الحقوق محفوظة © <bdi>2026</bdi></p></div></div></footer>
+<script src="page.js"></script>
+</body>
+</html>
