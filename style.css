@@ -126,6 +126,12 @@ body > footer { background: var(--night); color: #d6ebe6; padding: 34px max(5vw,
 body > footer .in { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 26px; }
 body > footer img { width: 124px; background: #fff; border-radius: 10px; padding: 10px; }
 
+@media (max-width: 1000px) {
+  .moon { left: 66%; top: 14px; width: 48px; box-shadow: 0 0 40px 8px #ffe88f59; }
+}
+@media (max-width: 760px) {
+  .moon { left: 40%; }
+}
 @media (max-width: 900px) {
   .steps { grid-template-columns: minmax(0, 1fr); }
   .care .in, .get .in { grid-template-columns: minmax(0, 1fr); }
@@ -141,7 +147,6 @@ body > footer img { width: 124px; background: #fff; border-radius: 10px; padding
   .strip { height: 54px; }
 }
 @media (max-width: 560px) {
-  .moon { left: 36%; top: 16px; width: 44px; box-shadow: 0 0 40px 8px #ffe88f59; }
   .steps li:not(:first-child) { grid-template-columns: minmax(0, 1fr); }
   .cta .btn, .get .btn { width: 100%; }
 }
